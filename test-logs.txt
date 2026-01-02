@@ -1,0 +1,24 @@
+Compiling 1 files with Solc 0.8.24
+Solc 0.8.24 finished in 1.77s
+Compiler run successful!
+
+Ran 16 tests for test/NFTMarket.t.sol:NFTMarketTest
+[PASS] testBuyNFT() (gas: 174533)
+[PASS] testDelistNFT() (gas: 112313)
+[PASS] testListMultipleNFTsWithPermit() (gas: 2034803)
+[PASS] testListNFT() (gas: 129301)
+[PASS] testListNFTWithPermit() (gas: 1943409)
+[PASS] testNonceIncrementsAfterSignature() (gas: 1940306)
+[PASS] testUpdatePrice() (gas: 132505)
+[PASS] testUpgradeToV2() (gas: 1955135)
+[PASS] testV2ListingsPreservedAfterUpgrade() (gas: 2005600)
+[PASS] testVersion() (gas: 14558)
+[PASS] testVersionAfterUpgrade() (gas: 1787748)
+[PASS] test_RevertWhen_BuyUnlistedNFT() (gas: 24851)
+[PASS] test_RevertWhen_BuyWithInsufficientPayment() (gas: 138243)
+[PASS] test_RevertWhen_InvalidSignature() (gas: 1842814)
+[PASS] test_RevertWhen_ListWithoutApproval() (gas: 36337)
+[PASS] test_RevertWhen_SignatureExpired() (gas: 1832912)
+Suite result: ok. 16 passed; 0 failed; 0 skipped; finished in 9.25ms (21.39ms CPU time)
+
+Ran 1 test suite in 171.83ms (9.25ms CPU time): 16 tests passed, 0 failed, 0 skipped (16 total tests)
